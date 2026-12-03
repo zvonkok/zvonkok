@@ -16,18 +16,18 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 4.40mb of code in 2831 edited files across 858 commits</small>
+                <small>estimation from 4.49mb of code in 2887 edited files across 865 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="209.1414870626135" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="209.1414870626135" y="0" width="128.5588093044925" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="337.70029636710603" y="0" width="113.67403595466357" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="451.3743323217696" y="0" width="7.765485767205875" height="8" fill="#427819"/>
-                    <rect mask="url(#languages-bar)" x="459.13981808897546" y="0" width="0.47403112529304686" height="8" fill="#384d54"/>
-                    <rect mask="url(#languages-bar)" x="459.6138492142685" y="0" width="0.3861507857314827" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="218.93792920892523" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="218.93792920892523" y="0" width="123.49575447305116" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="342.4336836819764" y="0" width="109.197190843361" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="451.6308745253374" y="0" width="7.5199109278485565" height="8" fill="#427819"/>
+                    <rect mask="url(#languages-bar)" x="459.1507854531859" y="0" width="0.47827160729660295" height="8" fill="#384d54"/>
+                    <rect mask="url(#languages-bar)" x="459.6290570604825" y="0" width="0.37094293951744395" height="8" fill="#00ADD8"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -39,8 +39,8 @@
                                 Rust
                             </div>
                             <small>
-                                <div>19.5k lines</div>
-                                <div>45.47%</div>
+                                <div>21.2k lines</div>
+                                <div>47.6%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -52,7 +52,7 @@
                             </div>
                             <small>
                                 <div>8.53k lines</div>
-                                <div>24.71%</div>
+                                <div>23.74%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -63,7 +63,7 @@
                                 Dockerfile
                             </div>
                             <small>
-                                <div>27 lines</div>
+                                <div>29 lines</div>
                                 <div>0.1%</div>
                             </small>
                         </div>
@@ -78,7 +78,7 @@
                             </div>
                             <small>
                                 <div>10.1k lines</div>
-                                <div>27.95%</div>
+                                <div>26.85%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -89,8 +89,8 @@
                                 Makefile
                             </div>
                             <small>
-                                <div>598 lines</div>
-                                <div>1.69%</div>
+                                <div>603 lines</div>
+                                <div>1.63%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -112,7 +112,7 @@
                 <h3 class="field">Recently used languages</h3>
                 <small>No recent push activity found
                 
-                  over last 7 days</small>
+                  over last 8 days</small>
                 <div class="row fill-width">
                     <section>
                     </section>
